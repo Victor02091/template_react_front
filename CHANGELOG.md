@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/Victor02091/template_react_front/compare/v0.2.2...v0.2.3) (2026-11-29)
+
+
+### Bug Fixes
+
+* verify release-please workflow ([239d25c](https://github.com/Victor02091/template_react_front/commit/239d25cc53657ab19d8f0adea16e8fe8743f94ce))
+
 ## 0.2.2 (2026-11-26)
 
 
